@@ -7,8 +7,8 @@
 
 ## jsoup的使用
 ### 导入
-1.[jsoup maven](https://mvnrepository.com/artifact/org.jsoup/jsoup)
-2.[dom4j maven](https://mvnrepository.com/artifact/dom4j/dom4j)(jsoup 不提供输出文件，辅助输出)
+1. [jsoup maven](https://mvnrepository.com/artifact/org.jsoup/jsoup)
+2. [dom4j maven](https://mvnrepository.com/artifact/dom4j/dom4j)    (jsoup 不提供输出文件功能，dom4j辅助输出)
 ###  api
 [jsoup Api](https://jsoup.org/apidocs/overview-summary.html)
 ### 开发指南
