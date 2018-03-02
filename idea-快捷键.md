@@ -121,6 +121,8 @@
 * Ctrl+Shift+F4，关闭活动选项卡
 * Ctrl+Tab，转到下一个拆分器
 * Ctrl+Shift+Tab，转到上一个拆分器
+***
+
 ## 重构
 * Ctrl+Alt+Shift+T，弹出重构菜单
 * Shift+F6，重命名
@@ -128,6 +130,8 @@
 * F5，复制
 * Alt+Delete，安全删除
 * Ctrl+Alt+N，内联
+***
+
 ## 查找
 * Ctrl+F，查找
 * Ctrl+R，替换
@@ -141,9 +145,11 @@
 * Ctrl+Alt+F7，显示用法
 * Ctrl+F7，在文件中查找用法
 * Ctrl+Shift+F7，在文件中高亮显示用法
+***
 
 ## VCS
 * Alt+~，VCS 操作菜单
 * Ctrl+K，提交更改
 * Ctrl+T，更新项目
 * Ctrl+Alt+Shift+D，显示变化
+***
