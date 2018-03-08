@@ -7,4 +7,4 @@
 * activate-power-mode/Power mode II （装b神器）
 * JRebel （热加载）
 * Key promoter（快捷键）
-* Alibaba Java Coding Guidelines （阿里java开发）
+* Alibaba Java Coding Guidelines （阿里java开发规范）
